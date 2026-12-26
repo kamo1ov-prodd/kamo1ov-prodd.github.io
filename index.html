@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kamo1ov.prodd</title>
+<meta name="claude:search" content="Portfolio website for a videographer and video editor, made as an Instagram link in bio. Visitors tap a moving thumbnail to watch any of twelve finished Reels with sound, see the client list, read about the author, call by phone or open Instagram to write. Deep blue studio look with a large portrait. Text is in Uzbek. Also: showreel, personal site, bio link page.">
+<meta name="description" content="Reels montaj, motion dizayn va suratga olish. Buxoro.">
+<meta name="theme-color" content="#141a33">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kamo1ov-prodd.github.io/">
+<meta property="og:title" content="Kamo1ov.prodd">
+<meta property="og:description" content="Reels montaj, motion dizayn va suratga olish. Buxoro.">
+<meta property="og:image" content="https://kamo1ov-prodd.github.io/rasm/ulashish.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="rasm/belgi.png">
+<link rel="apple-touch-icon" href="rasm/belgi.png">
+<link rel="preload" as="image" href="rasm/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
+<style>
+:root{color-scheme:dark;--night:#141a33;--blue:#2c46cf;--red:#ff4133;--black:#1c1c1c;--ink:#12162b;
+--foam:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='288' height='288'%3E%3Cdefs%3E%3Cpattern id='h' width='144' height='18' patternUnits='userSpaceOnUse'%3E%3Cpath d='M0 0h144v7H0z' fill='%23fff' fill-opacity='.04'/%3E%3Cpath d='M0 12h144v6H0z' fill='%23000' fill-opacity='.09'/%3E%3C/pattern%3E%3Cpattern id='v' width='18' height='144' patternUnits='userSpaceOnUse'%3E%3Cpath d='M0 0h7v144H0z' fill='%23fff' fill-opacity='.04'/%3E%3Cpath d='M12 0h6v144h-6z' fill='%23000' fill-opacity='.09'/%3E%3C/pattern%3E%3C/defs%3E%3Cpath fill='url(%23h)' d='M0 0h143v143H0zM145 145h143v143H145z'/%3E%3Cpath fill='url(%23v)' d='M145 0h143v143H145zM0 145h143v143H0z'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:#fff;font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1,h2{font-stretch:75%;font-weight:800;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(50px,14.6vw,64px)}
+h2{font-size:clamp(38px,6vw,56px)}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:start}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+section,footer{padding:clamp(52px,8vw,104px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 clamp(17px,5.4vw,24px);border-radius:8px;font-weight:700;text-decoration:none;background:#fff;color:var(--ink)}
+.btn.line{background:rgb(20 26 51/.55);color:#fff;box-shadow:inset 0 0 0 2px rgb(255 255 255/.75)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+/* Birinchi ekran */
+.hero{position:relative;padding:0;min-height:min(92svh,820px);display:flex;align-items:flex-end;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:26% 22%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0 0 -1px;z-index:-1;background:linear-gradient(#141a33b0,#141a3300 18%,#141a3300 42%,#141a33e0 72%,#141a33)}
+.hero .say{padding:0 max(5vw,18px) 30px;width:100%}
+.hero p{font-size:19px;line-height:1.4;margin-top:12px;max-width:30ch}
+nav{position:absolute;inset:0 0 auto;display:flex;gap:4px;justify-content:space-between;padding:8px max(4vw,10px);z-index:2}
+nav a{min-height:44px;display:flex;align-items:center;padding:0 8px;font-weight:600;font-size:16px;text-decoration:none;text-shadow:0 1px 8px #141a33}
+nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:5px}
+
+/* Ishlar */
+.works{padding-top:44px}
+.grid{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px;margin-top:26px}
+.grid button{display:block;width:100%}
+.shot{position:relative;display:block;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#0c1022}
+.shot>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot video{opacity:0}.shot video.on{opacity:1}
+.shot::after{content:"";position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M16 12.5v15l12-7.5z' fill='%23fff'/%3E%3C/svg%3E")}
+.grid b{display:block;margin-top:10px;line-height:1.25;font-weight:700}
+.grid small,.view small{display:block;font-size:15px;color:#b9c3ea;margin-top:3px}
+
+/* Mijozlar */
+.clients{background:#fff;color:var(--ink)}
+.clients ul{list-style:none;margin-top:24px;display:grid}
+.clients :is(button,a){text-decoration:none;display:grid;grid-template-columns:minmax(0,1fr) 40px;gap:2px 14px;align-items:center;width:100%;padding:15px 0;border-top:2px solid var(--ink)}
+.clients b{font-stretch:75%;font-weight:800;font-size:clamp(29px,3.4vw,38px);line-height:1.05}
+.clients small{font-size:16px;line-height:1.4;color:#454c69;grid-column:1}
+.clients i{grid-area:1/2/3/3;width:40px;height:40px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M16 12.5v15l12-7.5z' fill='%23fff'/%3E%3C/svg%3E")}
+.clients :is(button,a):hover b{color:var(--blue)}.clients :is(button,a):hover i{background-color:var(--red)}
+.clients a i{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M14 26 26 14M16.500 14H26v9.500' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E")}
+
+/* Men haqimda */
+.about{background:var(--black);padding-block:0}
+.about .in{display:grid}
+.about img{width:calc(100% + 2*max(5vw,18px));max-width:none;margin-inline:calc(-1*max(5vw,18px))}
+.about .txt{padding:8px 0 56px;display:grid;gap:16px;max-width:60ch}
+.big{font-stretch:75%;font-weight:800;font-size:clamp(84px,13vw,150px);line-height:1.12;margin-top:4px}
+.big+p{font-size:20px;font-weight:600;line-height:1.35;margin-top:-8px}
+
+/* Aloqa */
+.talk{background:var(--blue) var(--foam)}
+.talk p{font-size:19px;max-width:44ch;margin-top:14px}
+.num{display:inline-block;margin-top:18px;font-stretch:75%;font-weight:800;font-size:clamp(42px,10.5vw,84px);line-height:1.1;white-space:nowrap;text-decoration:none}
+.num:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+footer{background:#0c1022;padding-block:26px;font-size:16px;color:#b9c3ea}
+footer .in{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+footer a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+footer span{margin-inline-end:auto}
+
+/* Video oynasi */
+.view{border:0;padding:0;margin:auto;width:100vw;height:100dvh;max-width:none;max-height:none;background:#080b19;color:#fff}
+.view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.view::backdrop{background:#080b19}
+.view header,.view .bar{display:flex;align-items:center;gap:10px;padding:10px 16px}
+.view header div{flex:1}
+.view header b{display:block;line-height:1.25}
+.view video{width:100%;height:100%;object-fit:contain;background:#080b19}
+.view .bar{justify-content:center}
+.view button{min-height:44px;padding:0 18px;border-radius:8px;font-weight:700;background:#26305c}
+.view button:hover{background:var(--blue)}
+
+@media(min-width:680px){
+ .hero{min-height:min(88svh,780px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%);align-items:center;background:var(--night) var(--foam)}
+ .hero>img{position:static;grid-area:1/2;height:100%;min-height:560px;max-height:min(88svh,780px);object-position:26% 30%;z-index:0}
+ .hero::after{display:none}
+ .hero .say{grid-area:1/1;padding:80px 24px 48px max(5vw,18px)}
+ h1{font-size:clamp(48px,7.4vw,104px)}
+ nav{justify-content:flex-start;padding-inline:max(calc(5vw - 8px),10px);gap:10px;right:46%}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 18px}
+ .about .in{grid-template-columns:minmax(0,45%) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+ .about .txt{padding:56px 0}
+ .about img{width:100%;margin:0}
+}
+@media(min-width:900px){
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .clients ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<section class="hero" id="bosh">
+  <nav aria-label="Bo‘limlar"><a href="#ishlar">Ishlar</a><a href="#mijozlar">Mijozlar</a><a href="#men">Haqimda</a><a href="#aloqa">Aloqa</a></nav>
+  <img src="rasm/hero.jpg" alt="Studiyada Sony kamerani ushlab turgan muallif" width="853" height="1280">
+  <div class="say">
+    <h1>Kamo1ov.prodd</h1>
+    <p>Reels montaj, motion dizayn va suratga olish. Buxoro.</p>
+    <div class="btns"><a class="btn" href="#ishlar">Ishlarni ko‘rish</a><a class="btn line" href="https://ig.me/m/kamo1ov.prodd">Menga yozish</a></div>
+  </div>
+</section>
+
+<section class="works" id="ishlar"><div class="in">
+  <h2>Tanlangan ishlar</h2>
+  <ul class="grid" id="grid"></ul>
+</div></section>
+
+<section class="clients" id="mijozlar"><div class="in">
+  <h2>Kimlar bilan ishlaganman</h2>
+  <ul id="list"></ul>
+</div></section>
+
+<section class="about" id="men"><div class="in">
+  <img src="rasm/men.jpg" alt="Qo‘lida telefon uchun stabilizator ushlab turgan muallif" width="1124" height="1470" loading="lazy">
+  <div class="txt">
+    <h2>Men haqimda</h2>
+    <p class="big">2+ yil</p>
+    <p>mobilografiya va videografiya sohasida tajriba</p>
+    <p>Men Buxoroda ishlaydigan mobilograf va videografman. Ko‘proq ekspertlar uchun video qilaman: syomka va montaj.</p>
+  </div>
+</div></section>
+
+<section class="talk" id="aloqa"><div class="in">
+  <h2>Video kerakmi?</h2>
+  <p>Qo‘ng‘iroq qiling yoki Instagramda yozing.</p>
+  <a class="num" href="tel:+998505006622">+998 50 500 66 22</a>
+  <div class="btns"><a class="btn" href="https://ig.me/m/kamo1ov.prodd">Instagram Direct</a><a class="btn line" href="https://www.instagram.com/kamo1ov.prodd/">@kamo1ov.prodd</a></div>
+</div></section>
+
+<footer><div class="in"><span>Kamo1ov.prodd, Buxoro, 2026</span><a href="tel:+998505006622">+998 50 500 66 22</a><a href="#ishlar">Ishlar</a><a href="#mijozlar">Mijozlar</a><a href="#men">Haqimda</a><a href="#bosh">Yuqoriga</a></div></footer>
+
+<dialog class="view" id="view" aria-labelledby="vt">
+  <header><div><b id="vt"></b><small id="vc"></small></div><button id="vx">Yopish</button></header>
+  <video id="vv" controls playsinline preload="metadata"></video>
+  <div class="bar"><button id="vp">Oldingi</button><button id="vn">Keyingi</button></div>
+</dialog>
+
+<script>
+{
+// Yangi ish qo'shish: video/ID.mp4, video/ID-loop.mp4, rasm/ID.jpg fayllarini qo'ying va shu ro'yxatga qator yozing.
+const works=[
+ ['prounity','Yangi kasb: MDH logistikasi','Pro Unity','0:48'],
+ ['satashkent','Pirojki necha pul? SAT savoli','SATashkent','0:32'],
+ ['iphone','iPhone 18 Pro Max, kollaj reel','Shaxsiy ish','0:30'],
+ ['endoneromed','Migrenni kuchaytiruvchi 7 mahsulot','Endoneromed-Shifo','0:36'],
+ ['yonda','Yonda ilovasi bilan tanishuv','Yonda','0:49'],
+ ['familytrip','Bokuga 7 kunlik tur, tojik tilida','Family Trip','0:26'],
+ ['mobilograf','Mobilograf va videograf farqi','Shaxsiy ish','0:25'],
+ ['fabrika','IT, matematika va chet tili kurslari','Fabrika Junior','0:30'],
+ ['kogon','Kogon shahridagi kottejlar','Kogon kottejlari','0:46'],
+ ['pedestal','Yangi filial: kurslar va manzil','Pedestal','0:21'],
+ ['minar','Grafik dizayn kursi','Minar IT Akademiyasi','0:28'],
+ ['ahrorov','Ingliz tilida 12 zamon','Abdulloh Ahrorov','0:33']];
+const clients=[
+ ['prounity','Pro Unity','Ta’lim markazi. Kurs reklamalari, o‘quvchilar bilan suhbat'],
+ ['satashkent','SATashkent','SAT kurslari. Savol-javob, lug‘at va izohga javob videolari'],
+ ['endoneromed','Endoneromed-Shifo','Klinika. Shifokorlar bilan maslahat va savol-javob'],
+ ['https://www.instagram.com/stories/highlights/18028119008740412/','ProfMedService','Klinika. Shifokorlar bilan syomka, jumladan operatsiya xonasida'],
+ ['fabrika','Fabrika Junior','Bolalar o‘quv markazi. Motion reklama, ota-onalar seminari'],
+ ['pedestal','Pedestal','O‘quv markazi. Filial reklamasi, bayram tadbiri'],
+ ['minar','Minar IT Akademiyasi','Kurs reklamasi va seminar videosi'],
+ ['yonda','Yonda','Mobil ilova. Ekran yozuvi asosida tanishtiruv'],
+ ['familytrip','Family Trip','Sayohat agentligi. O‘zbek va tojik tilida tur reklamalari'],
+ ['ahrorov','Abdulloh Ahrorov','Ingliz tili o‘qituvchisi. Bepul darslar tanishtiruvi']];
+const $=i=>document.getElementById(i);
+$('grid').innerHTML=works.map(([id,t,c,d],i)=>`<li><button data-i="${i}"><span class="shot"><img src="rasm/${id}.jpg" alt="" loading="lazy" width="540" height="960"><video data-src="video/${id}-loop.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><b>${t}</b><small>${c}, ${d}</small></button></li>`).join('');
+$('list').innerHTML=clients.map(([id,n,t])=>{const k=`<b>${n}</b><small>${t}</small><i></i>`;
+ return '<li>'+(id.startsWith('https')?`<a href="${id}" aria-label="${n}: Instagramda ko‘rish">${k}</a>`:`<button data-i="${works.findIndex(w=>w[0]===id)}" aria-label="${n}: videoni ko‘rish">${k}</button>`)+'</li>'}).join('');
+
+// Ko'rinib turgan kartalar jim holda aylanadi
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:s})=>{
+  if(s&&!$('view').open){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+ document.querySelectorAll('.shot video').forEach(v=>{v.muted=true;v.addEventListener('playing',()=>v.classList.add('on'));io.observe(v)});
+}
+
+const view=$('view'),vv=$('vv');let cur=0;
+const show=i=>{cur=(i+works.length)%works.length;const [id,t,c,d]=works[cur];
+ $('vt').textContent=t;$('vc').textContent=c+', '+d;vv.poster=`rasm/${id}.jpg`;vv.src=`video/${id}.mp4`;vv.play().catch(()=>{})};
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;
+ document.querySelectorAll('.shot video').forEach(v=>v.pause());view.showModal();show(+b.dataset.i)});
+const stop=()=>{vv.pause();vv.removeAttribute('src');vv.load();
+ document.querySelectorAll('.shot video.on').forEach(v=>{const r=v.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)v.play().catch(()=>{})})};
+$('vx').onclick=()=>view.close();
+$('vp').onclick=()=>show(cur-1);
+$('vn').onclick=()=>show(cur+1);
+// Oyna qaysi yo'l bilan yopilmasin (tugma, Escape, orqaga), video to'xtaydi
+const mo=new MutationObserver(()=>{if(!view.open)stop()});mo.observe(view,{attributes:true,attributeFilter:['open']});
+view.addEventListener('keydown',e=>{if(e.target===vv)return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+}
+</script>
+</body>
+</html>
